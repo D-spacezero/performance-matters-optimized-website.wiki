@@ -3,20 +3,20 @@ https://xd.adobe.com/view/e47b3cea-e574-4679-afca-d9cf41f013ff-b128/?fullscreen
 
 # Design afspraken
 ## Kleuren
-    `--roze: #ffafd7;  `
-    `--blauw: #afe0ff;`
-    `--point-background: #c4c4c4;`
-    `--header: #2e3338;`
-    `--logo-blauw: #3a3c63;`
+    `--roze: #ffafd7;`  
+    `--blauw: #afe0ff;`  
+    `--point-background: #c4c4c4;`  
+    `--header: #2e3338;`  
+    `--logo-blauw: #3a3c63;`  
     `--logo-groen: #51b599;`  
-    `--logo-paars: #6e46cc;`
-    `--logo-oranje: #f19460;`
-    `--wit: #fbfbff;`
-    `--info: #dbd9e4;`
-    `--text: #131a27;`
+    `--logo-paars: #6e46cc;`  
+    `--logo-oranje: #f19460;`  
+    `--wit: #fbfbff;`  
+    `--info: #dbd9e4;`  
+    `--text: #131a27;`  
     `--goal-groen-licht: #4dd447;`  
-    `--goal-groen-donker: #549b54;`
-    `--goal-rood-licht: #d92f27;`
+    `--goal-groen-donker: #549b54;`  
+    `--goal-rood-licht: #d92f27;`  
     `--goal-rood-donker: #9b4948;`
 
 ## border-radius
