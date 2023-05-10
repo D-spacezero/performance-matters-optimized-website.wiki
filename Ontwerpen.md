@@ -1,4 +1,4 @@
-# design
+# Design
 https://xd.adobe.com/view/e47b3cea-e574-4679-afca-d9cf41f013ff-b128/?fullscreen
 
 # Design afspraken
@@ -19,7 +19,7 @@ https://xd.adobe.com/view/e47b3cea-e574-4679-afca-d9cf41f013ff-b128/?fullscreen
     `--goal-rood-licht: #d92f27;`  
     `--goal-rood-donker: #9b4948;`
 
-## border-radius
+## Border-radius
 Player numbers: 50%  
 Player stats: 20%  
 Content: 0.5em 
