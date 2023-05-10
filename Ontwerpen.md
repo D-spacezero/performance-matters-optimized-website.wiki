@@ -30,7 +30,7 @@ Content: 0.5em
 font-size: 2em;
 }`
 
-`h1 {
+`h2 {
 font-size: 1.65em;
 }`
 
