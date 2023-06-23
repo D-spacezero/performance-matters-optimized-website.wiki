@@ -1,4 +1,4 @@
-# Bouwen
+# De start
 Na het afronden van de ontwerpfase zijn we begonnen met het bouwen van onze website. We hebben als eerste Node geïnstalleerd en een package.Json file aangemaakt. Eerst zijn we begonnen met het nabouwen van het design zonder de API erbij te gebruiken. We begonnen met werken in branches, maar na een paar dagen hebben we al besloten om toch allebei in de main te gaan werken, omdat dat met z'n tweeën niet zo veel problemen opleverde en dat vinden wij eenvoudiger dan het werken met branches. Na een paar kleine probleempjes, lopen we met de spelers statistieken tegen het eerste grote probleem aan. De statistieken staan in een grid, maar willen niet op de goede plek terechtkomen. 
 ![image](https://github.com/D-spacezero/performance-matters-optimized-website/assets/112858394/30607d5b-6bfd-4e8b-b4fe-ce0bdcb127d6)
 
