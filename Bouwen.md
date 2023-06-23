@@ -12,3 +12,14 @@ Nu staat de basis website, het design zonder toegevoegde functies. Nu zijn we be
 Na het verwijderen van wat paddings en het toevoegen van `display: inline-block;` ziet het er weer goed uit. 
 ![image](https://github.com/D-spacezero/performance-matters-optimized-website/assets/112858394/88e98e30-a16b-416f-926f-e7cc386ef1bc)
 
+# Onderlingen samenwerking
+
+Gedurende het project werkte we in een 2 tal en bij aanvang hebben wij gezamenlijk een teamcanvas ingevuld om in 1 klap van elkaar te weten waar we goed in zijn en waar we eventueel begeleiding van elkaar nodig hadden. We gingen altijd gezamenlijk naast elkaar te werk en bij snelle vragen of meningen konden we die elkaar direct beantwoorden.
+
+In het door onze gemaakte project board hebben een X aantal taken neergezeten waarvan er zoveel mogelijk uitgevoerd moeten worden tijdens de sprint. Ieder kiest een paar van “Issues” op het Project Board en mankeert deze taak met hun naam. Zo zien we precies wie voor wat “verantwoording neemt” en als er vragen zijn over een van deze issues weet je gelijk bij wie daarvoor aanklopt.
+
+Projectboard link: https://github.com/users/D-spacezero/projects/2
+
+Naast dat we op school elkaar toewezen op taken en hierbinnen feedback vroegen. Deden wij dit ook wel eens online via bijv. Microsoft Teams. 
+
+<img width="1543" alt="Screenshot 2023-06-22 at 20 32 51" src="https://github.com/D-spacezero/performance-matters-optimized-website/assets/112856412/c9d2f53b-110d-4b62-952e-d1d1059a4416">
