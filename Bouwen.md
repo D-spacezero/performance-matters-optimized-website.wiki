@@ -3,13 +3,21 @@ Na het afronden van de ontwerpfase zijn we begonnen met het bouwen van onze webs
 ![image](https://github.com/D-spacezero/performance-matters-optimized-website/assets/112858394/30607d5b-6bfd-4e8b-b4fe-ce0bdcb127d6)
 
 We hebben dit probleem opgelost. Het bleek dat er een verkeerde grid-area op de stats stond waardoor ze niet goed in de grid terechtkwamen: 
+
 ![image](https://github.com/D-spacezero/performance-matters-optimized-website/assets/112858394/c1cf59b6-e208-4ce4-95d9-3a9f079c8b57)
 
-Nu staat de basis website, het design zonder toegevoegde functies. Nu zijn we bezig met het toevoegen van extra functies, zoals het ophalen van de namen uit de API. En omdat de spelers statistieken niet in de API staan gaan we die random laten genereren door middel van JavaScript. Nu hebben we weer een probleem met de opmaak van de lijsten op verschillende apparaten.
+#Nieuwe functies leren, Content generatie
+
+Nu staat de basis website, het design zonder toegevoegde functies. Nu zijn we bezig met het toevoegen van extra functies, zoals het ophalen van de namen uit de API. En omdat de spelers statistieken niet in de API staan gaan we die random laten genereren door middel van JavaScript. 
+
+Elke keer als je de pagina refreshed zie je dat er aan de spelers statistieken worden toegewezen en deze ook natuurlijk gezamenlijk in het middel van het scherm de totaal score vormt. Dit werken en het maken van dit soort nieuwe functies is altijd leuk misschien ook omdat uit jezelf je hier in eerste instantie nooit op zou verdiepen. 
+
+
+Binnen de layout lieten we af tegen een probleem met de opmaak van de lijsten op verschillende apparaten.
 
 ![image](https://github.com/D-spacezero/performance-matters-optimized-website/assets/112858394/f4156e53-7eb1-41d9-88f4-5395b134a09c)
 
-Na het verwijderen van wat paddings en het toevoegen van `display: inline-block;` ziet het er weer goed uit. 
+Deze zijn gelukkig vaak simpel te verhelpen in nader onderzoek. Na het verwijderen van wat paddings en het toevoegen van `display: inline-block;` ziet het er weer goed uit. 
 ![image](https://github.com/D-spacezero/performance-matters-optimized-website/assets/112858394/88e98e30-a16b-416f-926f-e7cc386ef1bc)
 
 # Onderlingen samenwerking
