@@ -6,7 +6,7 @@ We hebben dit probleem opgelost. Het bleek dat er een verkeerde grid-area op de 
 
 ![image](https://github.com/D-spacezero/performance-matters-optimized-website/assets/112858394/c1cf59b6-e208-4ce4-95d9-3a9f079c8b57)
 
-#Nieuwe functies leren, Content generatie
+# Nieuwe functies leren, Content generatie
 
 Nu staat de basis website, het design zonder toegevoegde functies. Nu zijn we bezig met het toevoegen van extra functies, zoals het ophalen van de namen uit de API. En omdat de spelers statistieken niet in de API staan gaan we die random laten genereren door middel van JavaScript. 
 
